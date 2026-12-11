@@ -1,5 +1,5 @@
 <div align="center">
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=beansxz&theme=0)](https://git-wrapped.com/profiles/beansxz)
+[[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=beansxz&theme=0)](https://git-wrapped.com/profiles/beansxz)](https://git-wrapped.com/profiles/beansxz)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <img src="./assets/banner-light.svg" alt="banner" width="100%">
